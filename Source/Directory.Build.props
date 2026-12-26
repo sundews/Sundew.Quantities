@@ -2,6 +2,8 @@
   <PropertyGroup>
     <Deterministic>true</Deterministic>
     <Version>3.0</Version>
+    <!-- Local builds count on from the last release tag. CI gets its version from vnr, and a Version that is raised here starts a line. -->
+    <SppReleaseTagFormat>v.{Version}</SppReleaseTagFormat>
     <OutputPath>bin/$(Configuration)</OutputPath>
     <LangVersion>preview</LangVersion>
     <Company>Hukano</Company>
